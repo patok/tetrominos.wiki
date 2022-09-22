@@ -1,4 +1,6 @@
-Bienvenido a **Tetrominos**, aplicación móvil clon de Tetris para Android. La empleamos como material para los TPs de la materia Seminario 2 - AUS - IPS.
+Bienvenido a **Tetrominos**, aplicación móvil clon de Tetris para Android. 
+
+La empleamos como material para los TPs de la materia Seminario 2 - AUS - IPS.
 
 Un **tetrominó** es una forma geométrica compuesta por cuatro cuadrados , conectados ortogonalmente (es decir, en los bordes y no en las esquinas). Los tetrominós, como el dominó y el pentominó, son un tipo particular de poliominó. El policubo correspondiente, llamado tetracubo, es una forma geométrica compuesta por cuatro cubos conectados ortogonalmente. Un uso popular de los tetrominós se encuentra en el videojuego **Tetris**, que se refiere a ellos como tetriminos. Los tetrominós utilizados en el juego son específicamente los tetrominós de un solo lado ([fuente Wikipedia](https://en.wikipedia.org/wiki/Tetromino)).
 

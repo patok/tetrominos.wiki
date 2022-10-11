@@ -15,5 +15,7 @@ Basado en el proyecto de juego https://github.com/patok/tetrominos en su versió
 
 * [Guia de shared preferences](https://developer.android.com/training/data-storage/shared-preferences)
 * [Utilizando diálogos de alerta.](https://developer.android.com/develop/ui/views/components/dialogs#AlertDialog)
+* [Usando ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel)
+* [Usando LiveData c/ Observer](https://developer.android.com/topic/libraries/architecture/livedata)
 
 Fecha limite de entrega: 3/11.

@@ -9,7 +9,7 @@ Basado en el proyecto de juego https://github.com/patok/tetrominos en su versió
 1. Diseñe un layout para una nueva **StartupActivity** que sirva de pantalla de bienvenida al juego, y permita seleccionar distintas dificultades: fácil, media, difícil. Provea un fondo de presentación del juego, y botones para seleccionar c/ dificultad.
 1. Implemente en la nueva **StartupActivity** del punto anterior, las llamadas a la GameMainActivity para que inicie en el nivel correspondiente a cada botón. Determine valores convenientes para los niveles de dificultad: fácil, medio, difícil. 
 1. (opcional) Proponga distintos gestos táctiles para controlar el movimiento (izquierda, abajo, derecha, rotación horaria, antihoraria, caida libre).
-1. (opcional) Sugiera de que manera implementar un "Hall of fame" de jugadores.
+1. (opcional) Sugiera de que manera implementar un "Hall of fame" de jugadores (mejores puntajes).
 
 ### Referencias
 

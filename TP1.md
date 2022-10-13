@@ -5,7 +5,7 @@ Basado en el proyecto de juego https://github.com/patok/tetrominos en su versió
 1. Provea un icono para la aplicación para reemplazar el actual robot blanco de fondo verde en el Home del dispositivo, tal cual lo hecho en el TP0-pto 3.
 1. Utilice un fondo con imagen tipo mosaico para el ConstraintLayout, tal cual lo hecho en el TP0-pto 4.
 1. Completar el **GameOverDialog** para reiniciar el juego desde el botón de reinicio.
-1. Almacenar el **puntaje máximo** del jugador en las preferencias de la GameMainActivity, y a su vez agregar en **GameOverDialog** un mensaje informado cuando el puntaje supere el valor máximo almacenado.
+1. Almacenar el **puntaje máximo** del jugador en las preferencias (SharedPreferences) de la GameMainActivity, y a su vez agregar en **GameOverDialog** un mensaje informado cuando el puntaje supere el valor máximo almacenado.
 1. Diseñe un layout para una nueva **StartupActivity** que sirva de pantalla de bienvenida al juego, y permita seleccionar distintas dificultades: fácil, media, difícil. Provea un fondo de presentación del juego, y botones para seleccionar c/ dificultad.
 1. Implemente en la nueva **StartupActivity** del punto anterior, las llamadas a la GameMainActivity para que inicie en el nivel correspondiente a cada botón. Determine valores convenientes para los niveles de dificultad: fácil, medio, difícil. 
 1. (opcional) Proponga distintos gestos táctiles para controlar el movimiento (izquierda, abajo, derecha, rotación horaria, antihoraria, caida libre).

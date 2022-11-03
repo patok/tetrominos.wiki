@@ -18,4 +18,4 @@ Basado en el proyecto de juego https://github.com/patok/tetrominos en su versió
 * [Detectando gestos comunes](https://developer.android.com/develop/ui/views/touch-and-input/gestures/detector)
 * [Cómo guardar datos en bbdd local con Room](https://developer.android.com/training/data-storage/room)
 
-Fecha limite de entrega: 3/11.
+Fecha limite de entrega: 17/11.

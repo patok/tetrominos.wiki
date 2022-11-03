@@ -12,9 +12,10 @@ Basado en el proyecto de juego https://github.com/patok/tetrominos en su versió
 
 ### Referencias
 
+* [Creando listas dinámicas con RecyclerView](https://developer.android.com/develop/ui/views/layout/recyclerview)
 * [Guia de shared preferences](https://developer.android.com/training/data-storage/shared-preferences)
-* [Utilizando diálogos de alerta.](https://developer.android.com/develop/ui/views/components/dialogs#AlertDialog)
-* 
-* 
+* [Customizando diálogos de alerta](https://developer.android.com/develop/ui/views/components/dialogs#CustomLayout)
+* [Detectando gestos comunes](https://developer.android.com/develop/ui/views/touch-and-input/gestures/detector)
+* [Cómo guardar datos en bbdd local con Room](https://developer.android.com/training/data-storage/room)
 
 Fecha limite de entrega: 3/11.

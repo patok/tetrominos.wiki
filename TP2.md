@@ -7,7 +7,7 @@ Basado en el proyecto de juego https://github.com/patok/tetrominos en su versió
 1. En la nueva **HallOfFameActivity**, que se encarga de mostrar los puntajes máximos de los usuarios (almacenados en BBDD sqlite3 local), se pide mejorar su layout para proveer: **título** de la ventana en la parte superior encima de la lista de puntajes; en la parte inferior de la ventana, debajo de la lista, sendos botones para **Salir** y **Reiniciar**. Implementar los manejadores de eventos de estos botones de modo que la funcionalidad quede completa.
 1. Cuando se detecta un nuevo puntaje alto, o sea dentro del top 10 de puntajes, en el diálogo GameOverDialog se pide al usuario que ingrese su nombre. Almacene el último nombre de jugador ingresado en las SharedPreferences, y preséntelo en el diálogo como valor por defecto, de manera que pueda reutilizar el ingresado previamente si así lo desea (el puntaje máximo no se necesita almacenar en las preferencias, sólo el nombre o alias del jugador).
 1. Codificar en el handler del botón del GameOverDialog la inserción del nuevo puntaje y el nombre de usuario en la bbdd (tip: emplear el objeto repo disponble en el HighScoreHelper).
-1. (opcional) Proponga de que manera obtener un fondo de juego distinto para cada nivel de juego.
+1. (opcional) Proponga una manera para obtener distintos fondos del juego según el nivel de juego.
 1. (opcional) Qué música o banda sonora, y que efectos (mas cortos y asociados a eventos) sugiere para el juego?
 
 ### Referencias
